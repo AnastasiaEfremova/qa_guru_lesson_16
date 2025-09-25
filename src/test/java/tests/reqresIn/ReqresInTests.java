@@ -14,11 +14,7 @@ import tests.models.getUsers.UsersResponse;
 
 import static io.qameta.allure.Allure.step;
 import static org.junit.jupiter.api.Assertions.*;
-import static tests.api.LoginApiClient.login;
-import static tests.api.UpdateUserApiClient.updateUser;
-import static tests.api.UserApiClient.getUser;
-import static tests.api.UsersApiClient.getUsers;
-import static tests.api.CreateUserApiClient.createUser;
+import static tests.api.UsersApiClient.*;
 
 public class ReqresInTests {
 

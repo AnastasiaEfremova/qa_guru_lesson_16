@@ -24,9 +24,17 @@ public class BaseSpecification {
             .contentType(JSON)
             .baseUri(BASE_URI);
 
-    public static ResponseSpecification responseSpecification = new ResponseSpecBuilder()
+    // Базовая спецификация для успешных ответов (200 OK)
+    public static ResponseSpecification successResponseSpec = new ResponseSpecBuilder()
+            .expectStatusCode(200)
             .log(LogDetail.STATUS)
             .log(LogDetail.BODY)
             .build();
 
+    // Спецификация для создания объекта (201 Created)
+    public static ResponseSpecification createdResponseSpec = new ResponseSpecBuilder()
+            .expectStatusCode(201)
+            .log(LogDetail.STATUS)
+            .log(LogDetail.BODY)
+            .build();
 }
