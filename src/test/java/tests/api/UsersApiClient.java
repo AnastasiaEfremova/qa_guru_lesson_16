@@ -48,17 +48,6 @@ public class UsersApiClient {
                 .extract().as(UpdateUserResponse.class);
     }
 
-    public static LoginResponse login(LoginRequest loginBody) {
-        return given(requestSpecification)
-                .basePath("/api/login")
-                .body(loginBody)
-                .when()
-                .post()
-                .then()
-                .spec(successResponseSpec)
-                .extract().as(LoginResponse.class);
-    }
-
     public static CreateUserResponse createUser(CreateUserRequest userRequest) {
         return given(requestSpecification)
                 .basePath("/api/users")
